@@ -13,8 +13,8 @@ require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bborbe/collection v1.21.9 // indirect
 	github.com/bborbe/errors v1.7.1 // indirect
-	github.com/bborbe/math v1.4.21 // indirect
-	github.com/bborbe/parse v1.12.8 // indirect
+	github.com/bborbe/math v1.4.22 // indirect
+	github.com/bborbe/parse v1.12.9 // indirect
 	github.com/bborbe/run v1.13.0 // indirect
 	github.com/bborbe/validation v1.5.12 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
